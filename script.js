@@ -1,22 +1,20 @@
-import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
-import {
-  getFirestore, collection, doc, getDoc, getDocs, setDoc, updateDoc, deleteDoc,
-  query, where, orderBy, limit
-} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
-import {
-  getAuth, GoogleAuthProvider, signInWithPopup, signInWithRedirect,
-  signOut, onAuthStateChanged
-} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
+// Import the functions you need from the SDKs you need
+import { initializeApp } from "firebase/app";
+// TODO: Add SDKs for Firebase products that you want to use
+// https://firebase.google.com/docs/web/setup#available-libraries
 
-// 1. Paste YOUR config from the Firebase console
+// Your web app's Firebase configuration
 const firebaseConfig = {
   apiKey: "AIzaSyCWfNJqu9U9aTdR15HTb0-8wQq7_tGwt6E",
   authDomain: "phy101-650d5.firebaseapp.com",
   projectId: "phy101-650d5",
   storageBucket: "phy101-650d5.firebasestorage.app",
   messagingSenderId: "350358186615",
-  appId: "1:350358186615:web:4265378d55580cc06ff472" 
+  appId: "1:350358186615:web:4265378d55580cc06ff472"
 };
+
+// Initialize Firebase
+const app = initializeApp(firebaseConfig);;
 
 // 2. Your Gmail (the admin). Use lowercase.
 const ADMIN_EMAIL = "danielonyibe7@gmail.com";
