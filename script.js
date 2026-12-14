@@ -51,7 +51,7 @@ $("googleBtn").onclick = async () => {
     if (e.code === "auth/popup-blocked" || e.code === "auth/operation-not-supported-in-this-environment") {
       signInWithRedirect(auth, provider);
     } else {
-      $("loginMsg").textContent = "Sign in failed. Please try again.";
+            $("loginMsg").textContent = "Sign in failed: " + e.code;
     }
   }
 };
