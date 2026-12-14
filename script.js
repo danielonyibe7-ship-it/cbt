@@ -10,10 +10,12 @@ import {
 
 // 1. Paste YOUR config from the Firebase console
 const firebaseConfig = {
-  apiKey: "AIzaSyCWfNJqu9U9aTdR15HTb0",
+  apiKey: "AIzaSyCWfNJqu9U9aTdR15HTb0-8wQq7_tGwt6E",
   authDomain: "phy101-650d5.firebaseapp.com",
   projectId: "phy101-650d5",
-  appId: "1:350358186615:web:4265378d55580cc06ff472"
+  storageBucket: "phy101-650d5.firebasestorage.app",
+  messagingSenderId: "350358186615",
+  appId: "1:350358186615:web:4265378d55580cc06ff472" 
 };
 
 // 2. Your Gmail (the admin). Use lowercase.
